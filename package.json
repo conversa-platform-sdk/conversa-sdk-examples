@@ -1,0 +1,15 @@
+{
+  "name": "conversa-sdk-examples",
+  "version": "1.0.0",
+  "description": "Example apps and integration tests for the conversa-sdk",
+  "scripts": {
+    "test": "node verify.js",
+    "verify": "node verify.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-fetch": "^2.7.0"
+  },
+  "license": "MIT"
+}
